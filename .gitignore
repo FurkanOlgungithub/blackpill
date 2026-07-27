@@ -1,0 +1,6 @@
+build/
+.mxproject
+*.hex
+*.bin
+*.elf
+*.map
